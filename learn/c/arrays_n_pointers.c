@@ -3,7 +3,17 @@
 /*
  * https://denniskubes.com/2012/08/19/pointers-and-arrays-in-c/
  *
+ * References:
+ * - C11 draft, 6.2.5 (Array types):
+ *   https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2310.pdf
+ * - C11 draft, 6.5.6 (Additive operators):
+ *   https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2310.pdf
+ *
  * FACT: Arrays are NOT pointers and pointers ARE NOT arrays.
+ *
+ * In most expressions, an array name is converted to a pointer to its
+ * first element. This allows pointer arithmetic and array indexing to
+ * interact, but it does not make the array itself a pointer.
  */
 
 int main(int argc, char **argv) {
