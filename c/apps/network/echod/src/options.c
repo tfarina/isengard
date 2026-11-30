@@ -35,7 +35,6 @@ static char const short_options[] =
   "C:" /* configuration file */
   "L:" /* log file */
   "P:" /* pid file */
-  "S"  /* show configuration */
   "V"  /* version */
   "a:" /* local address to bind */
   "b:" /* tcp backlog queue limit */
