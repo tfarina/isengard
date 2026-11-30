@@ -96,7 +96,7 @@ Options:\n\
   -u, --user=<username>      run %s as this user after init\n\
 "), progname);
     fprintf(stdout, _("\
-  -C, --config=<file>        specify alternate configuration file [default: %s]\n\
+  -C, --config=<file>        use the specified configuration file [default: %s]\n\
 "), DEF_CFGFILE);
     fprintf(stdout, _("\
   -P, --pidfile=<file>       write process id to the specified file [default: %s]\n\
