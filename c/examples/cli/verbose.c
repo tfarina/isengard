@@ -46,7 +46,7 @@ parse_args(int argc, char **argv)
   optind = 0;
 
   for (;;) {
-    optchr = getopt_long(argc, argv, short_options, long_options, (int *) 0);
+    optchr = getopt_long(argc, argv, short_options, long_options, NULL);
     /*
      * No more options. All command-line options have been parsed.
      */
