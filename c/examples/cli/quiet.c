@@ -8,10 +8,7 @@ static int want_quiet = 0;
 /**
  * Short options.
  */
-static char const short_options[] =
-  "h"  /* help */
-  "q"  /* quiet or silent */
-  ;
+static char const short_options[] = "hq";
 
 /**
  * Long options.

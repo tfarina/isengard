@@ -8,10 +8,7 @@ static int log_level = 2;
 /**
  * Short options.
  */
-static char const short_options[] =
-  "h"    /* help */
-  "v::"  /* verbosity */
-  ;
+static char const short_options[] = "hv::";
 
 /**
  * Long options.

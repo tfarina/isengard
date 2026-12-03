@@ -8,10 +8,7 @@ static int want_verbose = 0;
 /**
  * Short options.
  */
-static char const short_options[] =
-  "h"  /* help */
-  "v"  /* verbose */
-  ;
+static char const short_options[] = "hv";
 
 /**
  * Long options.
