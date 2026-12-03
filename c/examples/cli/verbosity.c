@@ -17,10 +17,10 @@ static char const short_options[] =
  * Long options.
  */
 static struct option const long_options[] = {
-/*{  name,       has_arg,       *flag, val } */
-  { "help",      no_argument,       0, 'h' },
-  { "verbosity", optional_argument, 0, 'v' },
-  { (char *) 0,  no_argument, (int *) 0, 0 }
+/*{  name,       has_arg,          *flag, val } */
+  { "help",      no_argument,       NULL, 'h' },
+  { "verbosity", optional_argument, NULL, 'v' },
+  { NULL,        0,                 NULL,  0  }
 };
 
 /**
