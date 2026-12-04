@@ -5,14 +5,8 @@
 
 static int want_verbose = 0;
 
-/**
- * Short options.
- */
 static char const short_options[] = "hv";
 
-/**
- * Long options.
- */
 static struct option const long_options[] = {
 /*{  name,     has_arg,    *flag, val } */
   { "help",    no_argument, NULL, 'h' },
