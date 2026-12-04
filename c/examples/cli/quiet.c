@@ -3,7 +3,7 @@
 #include <string.h>
 #include <stdlib.h>
 
-static int want_quiet = 0;
+static int qflag;
 
 static char const short_options[] = "hq";
 
@@ -51,7 +51,7 @@ parse_args(int argc, char **argv)
       usage(EXIT_SUCCESS);
 
     case 'q':  /* --quiet, --silent */
-      want_quiet = 1;
+      qflag = 1;
       break;
 
     default:
@@ -59,7 +59,7 @@ parse_args(int argc, char **argv)
     }
   }
 
-  printf("%d\n", want_quiet);
+  printf("%d\n", qflag);
 }
 
 int

@@ -3,7 +3,7 @@
 #include <string.h>
 #include <stdlib.h>
 
-static int want_verbose = 0;
+static int vflag;
 
 static char const short_options[] = "hv";
 
@@ -50,7 +50,7 @@ parse_args(int argc, char **argv)
       usage(EXIT_SUCCESS);
 
     case 'v':  /* --verbose */
-      want_verbose = 1;
+      vflag = 1;
       break;
 
     default:
@@ -58,7 +58,7 @@ parse_args(int argc, char **argv)
     }
   }
 
-  printf("%d\n", want_verbose);
+  printf("%d\n", vflag);
 }
 
 int
