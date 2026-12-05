@@ -47,12 +47,12 @@ parse_args(int argc, char **argv)
     }
 
     switch (optchr) {
-    case 'h':
-      usage(EXIT_SUCCESS);
-
     case 'q':  /* --quiet, --silent */
       qflag = 1;
       break;
+
+    case 'h':
+      usage(EXIT_SUCCESS);
 
     default:
       usage(EXIT_FAILURE);

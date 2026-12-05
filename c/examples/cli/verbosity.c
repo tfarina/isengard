@@ -51,9 +51,6 @@ parse_args(int argc, char **argv)
     }
 
     switch (optchr) {
-    case 'h':
-      usage(EXIT_SUCCESS);
-
     case 'v':
       if (optarg) {
         if (optarg[0] == 'v') {
@@ -66,6 +63,9 @@ parse_args(int argc, char **argv)
 	log_level++;
       }
       break;
+
+    case 'h':
+      usage(EXIT_SUCCESS);
 
     default:
       usage(EXIT_FAILURE);
