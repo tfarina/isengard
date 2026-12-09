@@ -29,8 +29,8 @@ usage(int status)
   exit(status);
 }
 
-static void
-parse_args(int argc, char **argv)
+int
+main(int argc, char **argv)
 {
   int optchr;
 
@@ -56,12 +56,6 @@ parse_args(int argc, char **argv)
   }
 
   printf("%d\n", vflag);
-}
-
-int
-main(int argc, char **argv)
-{
-  parse_args(argc, argv);
 
   return 0;
 }
