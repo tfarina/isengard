@@ -37,7 +37,7 @@ main(int argc, char **argv)
 
   optind = 0;
 
-  for (;;) {
+  while (1) {
     optchr = getopt_long(argc, argv, short_options, long_options, NULL);
     if (optchr == -1) {
       break;
