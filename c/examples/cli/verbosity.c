@@ -37,17 +37,16 @@ usage(int status)
 int
 main(int argc, char **argv)
 {
-  int optchr;
+  int ch;
 
   optind = 0;
 
   while (1) {
-    optchr = getopt_long(argc, argv, short_options, long_options, NULL);
-    if (optchr == -1) {
+    ch = getopt_long(argc, argv, short_options, long_options, NULL);
+    if (ch == -1) {
       break;
     }
-
-    switch (optchr) {
+    switch (ch) {
     case 'v':
       if (optarg) {
         if (optarg[0] == 'v') {
