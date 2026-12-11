@@ -12,7 +12,7 @@ static struct option const long_options[] = {
   { "help",   no_argument, NULL, 'h' },
   { "quiet",  no_argument, NULL, 'q' },
   { "silent", no_argument, NULL, 'q' },
-  { NULL,     no_argument, NULL,  0  }
+  { NULL,     0,           NULL,  0  }
 };
 
 /**
