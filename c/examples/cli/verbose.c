@@ -5,8 +5,6 @@
 
 static int vflag;
 
-static char const short_options[] = "hv";
-
 static struct option const long_options[] = {
 /*{  name,     has_arg,    *flag, val } */
   { "help",    no_argument, NULL, 'h' },
@@ -37,7 +35,7 @@ main(int argc, char **argv)
   optind = 0;
 
   while (1) {
-    ch = getopt_long(argc, argv, short_options, long_options, NULL);
+    ch = getopt_long(argc, argv, "hv", long_options, NULL);
     if (ch == -1) {
       break;
     }
