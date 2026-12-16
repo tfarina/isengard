@@ -4,6 +4,7 @@ int main(int argc, char *argv[])
 {
   GtkWidget *window;
   GtkWidget *vbox;
+  GtkWidget *scrolled_window;
   GtkWidget *textview;
 
   gtk_init(&argc, &argv);
@@ -19,8 +20,16 @@ int main(int argc, char *argv[])
   gtk_container_add(GTK_CONTAINER(window), vbox);
   gtk_widget_show(vbox);
 
+  scrolled_window = gtk_scrolled_window_new(NULL, NULL);
+  gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(scrolled_window),
+                                 GTK_POLICY_AUTOMATIC,
+                                 GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_shadow_type(GTK_SCROLLED_WINDOW(scrolled_window), GTK_SHADOW_IN);
+  gtk_box_pack_start(GTK_BOX(vbox), scrolled_window, TRUE, TRUE, 0);
+  gtk_widget_show(scrolled_window);
+
   textview = gtk_text_view_new();
-  gtk_box_pack_start(GTK_BOX(vbox), textview, TRUE, TRUE, 0);
+  gtk_container_add(GTK_CONTAINER(scrolled_window), textview);
   gtk_widget_show(textview);
 
   gtk_widget_show(window);
