@@ -54,8 +54,8 @@ main(int argc, char *argv[])
   file_menu_item = gtk_menu_item_new_with_mnemonic("_File");
   open_menu_item = gtk_menu_item_new_with_mnemonic("_Open...");
 
-  gtk_menu_item_set_submenu(GTK_MENU_ITEM(file_menu_item), file_submenu);
   gtk_menu_shell_append(GTK_MENU_SHELL(file_submenu), open_menu_item);
+  gtk_menu_item_set_submenu(GTK_MENU_ITEM(file_menu_item), file_submenu);
 
   menubar = gtk_menu_bar_new();
   gtk_menu_shell_append(GTK_MENU_SHELL(menubar), file_menu_item);
