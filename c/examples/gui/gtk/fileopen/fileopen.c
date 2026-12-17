@@ -50,16 +50,15 @@ main(int argc, char *argv[])
   vbox = gtk_vbox_new(FALSE, 0);
   gtk_container_add(GTK_CONTAINER(window), vbox);
 
-  menubar = gtk_menu_bar_new();
-
   file_menu = gtk_menu_new();
   file_item = gtk_menu_item_new_with_mnemonic("_File");
   open_item = gtk_menu_item_new_with_mnemonic("_Open...");
 
   gtk_menu_item_set_submenu(GTK_MENU_ITEM(file_item), file_menu);
   gtk_menu_shell_append(GTK_MENU_SHELL(file_menu), open_item);
-  gtk_menu_shell_append(GTK_MENU_SHELL(menubar), file_item);
 
+  menubar = gtk_menu_bar_new();
+  gtk_menu_shell_append(GTK_MENU_SHELL(menubar), file_item);
   gtk_box_pack_start(GTK_BOX(vbox), menubar, FALSE, FALSE, 0);
 
   g_signal_connect(G_OBJECT(window), "destroy",
