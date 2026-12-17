@@ -36,9 +36,9 @@ main(int argc, char *argv[])
   GtkWidget *vbox;
 
   GtkWidget *menubar;
-  GtkWidget *file_menu;
-  GtkWidget *file_item;
-  GtkWidget *open_item;
+  GtkWidget *file_submenu;
+  GtkWidget *file_menu_item;
+  GtkWidget *open_menu_item;
 
   gtk_init(&argc, &argv);
 
@@ -50,21 +50,21 @@ main(int argc, char *argv[])
   vbox = gtk_vbox_new(FALSE, 0);
   gtk_container_add(GTK_CONTAINER(window), vbox);
 
-  file_menu = gtk_menu_new();
-  file_item = gtk_menu_item_new_with_mnemonic("_File");
-  open_item = gtk_menu_item_new_with_mnemonic("_Open...");
+  file_submenu = gtk_menu_new();
+  file_menu_item = gtk_menu_item_new_with_mnemonic("_File");
+  open_menu_item = gtk_menu_item_new_with_mnemonic("_Open...");
 
-  gtk_menu_item_set_submenu(GTK_MENU_ITEM(file_item), file_menu);
-  gtk_menu_shell_append(GTK_MENU_SHELL(file_menu), open_item);
+  gtk_menu_item_set_submenu(GTK_MENU_ITEM(file_menu_item), file_submenu);
+  gtk_menu_shell_append(GTK_MENU_SHELL(file_submenu), open_menu_item);
 
   menubar = gtk_menu_bar_new();
-  gtk_menu_shell_append(GTK_MENU_SHELL(menubar), file_item);
+  gtk_menu_shell_append(GTK_MENU_SHELL(menubar), file_menu_item);
   gtk_box_pack_start(GTK_BOX(vbox), menubar, FALSE, FALSE, 0);
 
   g_signal_connect(G_OBJECT(window), "destroy",
 		   G_CALLBACK(gtk_main_quit), NULL);
 
-  g_signal_connect(G_OBJECT(open_item), "activate",
+  g_signal_connect(G_OBJECT(open_menu_item), "activate",
 		   G_CALLBACK(on_file_open_cb), window);
 
   gtk_widget_show_all(window);
