@@ -4,7 +4,7 @@ int main(int argc, char *argv[])
 {
   GtkWidget *window;
   GtkWidget *vbox;
-  
+
   GtkWidget *toolbar;
   GtkToolItem *new_item;
   GtkToolItem *open_item;
@@ -35,14 +35,14 @@ int main(int argc, char *argv[])
   gtk_toolbar_insert(GTK_TOOLBAR(toolbar), save_item, -1);
 
   separator_item = gtk_separator_tool_item_new();
-  gtk_toolbar_insert(GTK_TOOLBAR(toolbar), separator_item, -1); 
+  gtk_toolbar_insert(GTK_TOOLBAR(toolbar), separator_item, -1);
 
   exit_item = gtk_tool_button_new_from_stock(GTK_STOCK_QUIT);
   gtk_toolbar_insert(GTK_TOOLBAR(toolbar), exit_item, -1);
 
   gtk_box_pack_start(GTK_BOX(vbox), toolbar, FALSE, FALSE, 5);
 
-  g_signal_connect(G_OBJECT(exit_item), "clicked", 
+  g_signal_connect(G_OBJECT(exit_item), "clicked",
 		   G_CALLBACK(gtk_main_quit), NULL);
 
   g_signal_connect(G_OBJECT(window), "destroy",
